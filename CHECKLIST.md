@@ -3,17 +3,18 @@
 Phases follow `Docs/ROADMAP.md`. Updated 2026-12-30. What changed in December and how it was
 checked: `Docs/IMPROVEMENTS.md`. The August version of this list is summarised in `LOG.md`.
 
-**Where it stands:** the app is finished and passes its checks locally. It is not online, and nobody has
-compared a drawing with a real seat.
+**Where it stands:** live at https://metastadium.vercel.app and passing its checks there. Nobody has
+compared a drawing with a photo from a known seat.
 
 ## Waiting for Azim
 
 - [ ] **Sit in a known seat at Stadium Perak and compare a photo with the drawing.** Most valuable next step
-- [ ] Carry on, given that JTicketing already shows 3D seat views of both Kuala Lumpur venues? (PRD stop condition, top of `Docs/PRD.md`)
+- [x] Carry on despite JTicketing: yes, decided 2026-12-30
 - [ ] Pick a logo: A, B or C in `Docs/brand/options/compare.png`. B recommended
-- [ ] Put the code on GitHub (this folder is not a git repository yet)
-- [ ] Put the site online with Vercel
-- [ ] Create a Firebase project, which turns reports on. Steps in `README.md`
+- [x] Code on GitHub, public: https://github.com/Azimlearning/MetaStadium
+- [x] Site on Vercel. A push to `main` publishes it
+- [ ] Turn reports on. The Firebase project (`metastadium-my`, database in Singapore, rules published) is
+      ready; Google sign-in needs a support email, which Google shows publicly
 - [ ] Major upgrades: Next 16, Firebase 13, Vitest 5
 
 ## Phase 0: venue data
@@ -21,6 +22,7 @@ compared a drawing with a real seat.
 - [x] Names updated for the March 2026 renaming
 - [x] Block numbers from current seat maps for both Kuala Lumpur venues
 - [ ] Row counts, stand heights and steepness: **no public source, estimated.** Rows are chosen so the totals fit
+- [x] Levels and roofs checked by eye against public photos: TM Stadium Nasional matches; Stadium Perak was missing its east roof, now added as an estimate
 - [ ] Stadium Perak's real block names: not found. Ours are descriptions
 - [ ] **Exit check: rows within 3 of the truth. Not met, cannot be checked without a visit**
 - [x] Exit check: seats within 10% of published capacity (+0.3%, +4.1%, -1.2%)
@@ -34,8 +36,9 @@ compared a drawing with a real seat.
 - [x] Venue page, seat page, rows, targets, block search
 - [x] `~` on every estimate; works without 3D and without JavaScript
 - [x] Nothing drawn while idle; 115 kB of JavaScript before a seat page is usable
-- [ ] Online
-- [ ] Loads in under 2.5 s on a phone over 4G: cannot be measured until it is online
+- [x] Online
+- [ ] Loads in under 2.5 s on a phone over 4G: text in about 1.3 s, 3D in 3.4 to 3.8 s on a simulated slow phone
+      without a graphics chip. Needs a real phone to settle
 - [ ] **Photo check at Stadium Perak**
 
 ## Phase 3: sun and shade

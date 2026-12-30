@@ -12,7 +12,10 @@ Details and before/after pictures: `Docs/IMPROVEMENTS.md`.
 - Report form (always failed), "near a gate" filter (did nothing), venue files that would not load once hosted.
 - 14 findings from an independent review, including a crash when typing a year in the date box.
 
+- Stadium Perak's east stand was shown as uncovered. Public photos show a roof there, now added as an estimate.
+
 ### Added
+- Live site at https://metastadium.vercel.app, published from `main`.
 - All 102 blocks at TM Stadium Nasional, 50 at Unifi Arena, 32 at Stadium Perak.
 - Stands, roof, pitch markings and people in the seat view. Pitch, goal and stage targets.
 - Sun timeline per seat, pickers and "better" marks on Compare, sun filter in the group finder.

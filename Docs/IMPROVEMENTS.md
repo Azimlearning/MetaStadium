@@ -86,7 +86,7 @@ Checked in a real browser against the final build, at desktop and phone width.
 | Plan and getting started steps | yes | All four steps, survives a reload, recovers from damaged data |
 | Welcome and guided tour, 6 chapters | yes | Clicked through to the end on both sizes |
 | Report, moderate, publish, daily limit | yes, locally | Full run against Firebase's local emulators. Never run on a real project |
-| Hosted site | not deployed | The same files served locally pass every check |
+| Hosted site | yes | The same browser walk against metastadium.vercel.app |
 
 ## What changed, by theme
 
@@ -103,7 +103,7 @@ Checked in a real browser against the final build, at desktop and phone width.
 |---|---|
 | Photo check at Stadium Perak | Needs a person in a seat. Still the most valuable next step |
 | Row counts, stand heights and steepness | No public source found. Marked as estimates |
-| Deployment, code repository, Firebase project | Each publishes something or opens an account, so they wait for a yes |
+| Reports on the live site | The Firebase project is ready. Google sign-in needs a public support email first |
 | Final logo | Three options in [brand/options](brand/options/) |
 | Next 16, Firebase 13, Vitest 5 | Major upgrades. They clear the remaining `npm audit` warnings but need their own round of testing |
 | Seat numbers within a row | The view is from the middle of the block |

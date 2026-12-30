@@ -6,6 +6,7 @@
 Pick a block and row at a Malaysian venue and get the view, the sightline over the head in front, and the sun, with every estimate marked as one.
 
 <p>
+  <a href="https://metastadium.vercel.app"><img src="https://img.shields.io/badge/Live-metastadium.vercel.app-E6EAEF?style=for-the-badge" alt="Live at metastadium.vercel.app"></a>
   <img src="https://img.shields.io/badge/Venues-3-4FD1C5?style=for-the-badge" alt="3 venues">
   <img src="https://img.shields.io/badge/Tests-117_passing-2ea44f?style=for-the-badge" alt="117 tests passing">
   <img src="https://img.shields.io/badge/Status-not_checked_against_a_real_seat_yet-E8873A?style=for-the-badge" alt="Status: not checked against a real seat yet">
@@ -112,7 +113,7 @@ The site is plain files; there is no server. More in [ARCHITECTURE.md](Docs/ARCH
 
 ## Honest limits
 
-- **Nobody has compared a drawing with a photo from the real seat yet.** Until then this is a good estimate, not a verified view.
+- **Nobody has compared a drawing with a photo from a known seat yet.** Until then this is a good estimate, not a verified view. Levels and roofs were checked by eye against public photos of TM Stadium Nasional and Stadium Perak.
 - Mapped or published: building outlines, pitch direction, roof outlines, total seats, and block numbers at the two Kuala Lumpur venues.
 - Estimated: how steep and how high each level is, how many rows it has, and where each block starts.
 - Stadium Perak's block names are ours. We found no public seat map that numbers them.
@@ -143,9 +144,10 @@ Without this the app is complete except that the report form is hidden.
 
 ## Deployment
 
-Any static host works: `npm run build` writes the site to `frontend/out`. For Vercel, import the
-repository and set the root directory to `MetaStadium/frontend`; headers are in `vercel.json`.
-Nothing is deployed yet.
+Live at [metastadium.vercel.app](https://metastadium.vercel.app). A push to `main` publishes it.
+
+Any static host works: `npm run build` writes the site to `frontend/out`. For your own copy on Vercel,
+import the repository and set the root directory to `MetaStadium/frontend`; headers are in `vercel.json`.
 
 ## Repository layout
 

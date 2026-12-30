@@ -68,9 +68,10 @@ describe('a seat', () => {
     expect(describeSeat(perak, block(perak, 'lower-w'), 1).position).toBe('On halfway, west side');
     expect(describeSeat(perak, block(perak, 'lower-n'), 1).position).toBe('Behind a goal, north side');
   });
-  it('is under the roof at Stadium Perak only in the west grandstand', () => {
+  it('is under a roof at Stadium Perak in the west and east stands, not behind the goals', () => {
     expect(describeSeat(perak, block(perak, 'upper-w'), 5).underRoof).toBe(true);
-    expect(describeSeat(perak, block(perak, 'upper-e'), 5).underRoof).toBe(false);
+    expect(describeSeat(perak, block(perak, 'upper-e'), 5).underRoof).toBe(true);
+    expect(describeSeat(perak, block(perak, 'upper-n'), 5).underRoof).toBe(false);
   });
   it('has nobody ahead in the front row, and somebody lower and nearer in every other', () => {
     expect(describeSeat(kl, block(kl, '112'), 1).eyeInFront).toBeNull();

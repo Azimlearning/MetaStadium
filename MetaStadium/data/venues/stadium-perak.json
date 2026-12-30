@@ -34,12 +34,13 @@
   ],
   "blockNames": {
     "confidence": "estimated",
-    "note": "No public seat map of Stadium Perak numbers its blocks, so these are named by compass direction. They will not match your ticket. The covered grandstand is W."
+    "note": "No public seat map of Stadium Perak numbers its blocks, so these are named by compass direction. They will not match your ticket. The main grandstand is W. The stand opposite, E, is covered too."
   },
   "rowLabels": "number",
 
   "roofs": [
-    { "outer": [[48.2, -81.5], [47.7, -53.8], [-50, -55.6], [-49.5, -83.3]], "y": 24, "planConfidence": "sourced", "heightConfidence": "estimated" }
+    { "outer": [[48.2, -81.5], [47.7, -53.8], [-50, -55.6], [-49.5, -83.3]], "y": 24, "planConfidence": "sourced", "heightConfidence": "estimated" },
+    { "outer": [[48.2, 81.5], [47.7, 53.8], [-50, 55.6], [-49.5, 83.3]], "y": 24, "planConfidence": "estimated", "heightConfidence": "estimated" }
   ],
 
   "gates": [],
@@ -48,16 +49,18 @@
   "sources": [
     { "field": "location, orientationDeg", "url": "https://www.openstreetmap.org/way/617586947", "accessed": "2026-12-30", "note": "Mapped pitch outline, 105.1 m on the long side, bearing 0.3 degrees." },
     { "field": "buildingHalfExtentsM", "url": "https://www.openstreetmap.org/way/617586948", "accessed": "2026-12-30", "note": "233 x 168 m outline." },
-    { "field": "roofs[0] plan", "url": "https://www.openstreetmap.org/way/642805612", "accessed": "2026-12-30", "note": "One 98 x 28 m roof, over the west grandstand only. Height is not published." },
+    { "field": "roofs[0] plan", "url": "https://www.openstreetmap.org/way/642805612", "accessed": "2026-12-30", "note": "The 98 x 28 m roof over the west grandstand. Height is not published." },
+    { "field": "roofs[1]", "url": "https://www.google.com/maps/search/Stadium+Perak+Ipoh/", "accessed": "2026-12-30", "note": "Visitor photos from 2022 show a second roof along the east stand. It is not mapped in OpenStreetMap. Size and position are ASSUMED to mirror the west roof, not measured or traced." },
     { "field": "publishedCapacity", "url": "https://en.wikipedia.org/wiki/Perak_Stadium", "accessed": "2026-12-30", "note": "42,500. The article also confirms a certified 400 m track, which sets how close the front row can be." },
     { "field": "field", "url": "https://www.openstreetmap.org/way/617586947", "accessed": "2026-12-30", "note": "Mapped 105 x 72 m; kept at the standard 105 x 68 m because the mapped width may include the run-off." },
-    { "field": "tiers", "url": null, "note": "NOT SOURCED. Whether the stand is really split into two levels has not been confirmed." }
+    { "field": "tiers", "url": "https://www.google.com/maps/search/Stadium+Perak+Ipoh/", "accessed": "2026-12-30", "note": "Visitor photos from 2022 confirm two levels with a walkway between them. Row counts, steepness and heights are NOT SOURCED." }
   ],
 
   "lastValidated": null,
   "accuracy": [
-    "Mapped or published: the pitch and its compass direction, the stadium outline, the grandstand roof and total seats.",
-    "Estimated: rows, steepness, height, and the split into lower and upper rows. This is the least certain of the three venues.",
+    "Mapped or published: the pitch and its compass direction, the stadium outline, the west roof and total seats.",
+    "Seen in visitor photos, size estimated: the two levels, and the roof over the east stand.",
+    "Estimated: rows, steepness and heights. This is the least certain of the three venues.",
     "Named by us: every block. We found no public seat map with block numbers.",
     "Not checked against a photo from a real seat yet."
   ]
