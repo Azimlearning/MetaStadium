@@ -16,6 +16,8 @@ Details and before/after pictures: `Docs/IMPROVEMENTS.md`.
 
 ### Added
 - Live site at https://metastadium.vercel.app, published from `main`.
+- Logo "Your block" in the header, tab icon, phone icon and link preview.
+- Obstruction reports switched on for the live site.
 - All 102 blocks at TM Stadium Nasional, 50 at Unifi Arena, 32 at Stadium Perak.
 - Stands, roof, pitch markings and people in the seat view. Pitch, goal and stage targets.
 - Sun timeline per seat, pickers and "better" marks on Compare, sun filter in the group finder.

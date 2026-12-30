@@ -1,6 +1,7 @@
 import type { Metadata, Viewport } from 'next';
 import localFont from 'next/font/local';
 import Link from 'next/link';
+import { LogoMark } from '@/components/LogoMark';
 import { Onboarding } from '@/components/Onboarding';
 import { venues } from '@/lib/venues';
 import './globals.css';
@@ -10,8 +11,11 @@ const body = localFont({ src: './fonts/inter-latin-wght-normal.woff2', variable:
 const mono = localFont({ src: './fonts/jetbrains-mono-latin-wght-normal.woff2', variable: '--font-mono', weight: '100 800' });
 
 export const metadata: Metadata = {
+  metadataBase: new URL('https://metastadium.vercel.app'),
   title: { default: 'MetaStadium: see the view from a seat before you buy', template: '%s | MetaStadium' },
   description: 'Pick a block and row at TM Stadium Nasional (Bukit Jalil), Unifi Arena or Stadium Perak and see the view, the sightline and the sun.',
+  openGraph: { siteName: 'MetaStadium', type: 'website' },
+  twitter: { card: 'summary_large_image' },
 };
 
 export const viewport: Viewport = { themeColor: '#0B0D10' };
@@ -24,7 +28,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         <a href="#main" className="btn btn-primary sr-only focus:not-sr-only focus:absolute focus:left-2 focus:top-2 focus:z-50">Skip to content</a>
         <header className="border-b border-border">
           <div className="mx-auto flex max-w-6xl flex-wrap items-center justify-between gap-x-6 px-4 sm:px-6">
-            <Link href="/" className="inline-flex min-h-11 items-center font-display text-lg font-medium">MetaStadium</Link>
+            <Link href="/" className="inline-flex min-h-11 items-center gap-2 font-display text-lg font-bold tracking-tight"><LogoMark />MetaStadium</Link>
             <nav aria-label="Main" className="flex flex-wrap gap-x-4 text-sm">
               {venues.map((v) => (
                 <Link key={v.id} href={`/venues/${v.id}`} className="hidden min-h-11 items-center text-text-dim hover:text-accent md:inline-flex">{v.name}</Link>

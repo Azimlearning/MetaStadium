@@ -34,11 +34,12 @@ This falls inside the Nov 2 to Dec 31 freeze; said once, then done as asked.
 ### Later the same day: published
 - Azim decided: carry on despite JTicketing, public repository, deploy on Vercel, use Google products to explore.
 - **Firebase stays.** Moving was offered if Firebase was hard; it was not. The command line made the project,
-  database (Singapore) and rules in minutes. Only Google sign-in waits, for a public support email.
+  database (Singapore) and rules in minutes. Google sign-in is on, with a support email Azim agreed to show.
 - **Google Maps was used to look, not to measure.** Its terms do not allow tracing. Visitor photos showed a roof
   over the east stand at Stadium Perak that OpenStreetMap does not have, and confirmed two levels. The roof
   copies the mapped west roof and is marked as an estimate. Google's images are not in the repository.
 - Personal details were taken out of the docs before publishing. `MASTER_PROMPT.md` stays local.
+- Logo: Azim picked B, "Your block".
 - The major upgrades still wait. The open warnings are about Next's server, which this site does not run.
 
 ### Next

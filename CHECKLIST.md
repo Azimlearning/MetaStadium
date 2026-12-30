@@ -10,11 +10,12 @@ compared a drawing with a photo from a known seat.
 
 - [ ] **Sit in a known seat at Stadium Perak and compare a photo with the drawing.** Most valuable next step
 - [x] Carry on despite JTicketing: yes, decided 2026-12-30
-- [ ] Pick a logo: A, B or C in `Docs/brand/options/compare.png`. B recommended
+- [x] Logo: B, "Your block". Kit in `Docs/brand/kit`
 - [x] Code on GitHub, public: https://github.com/Azimlearning/MetaStadium
 - [x] Site on Vercel. A push to `main` publishes it
-- [ ] Turn reports on. The Firebase project (`metastadium-my`, database in Singapore, rules published) is
-      ready; Google sign-in needs a support email, which Google shows publicly
+- [x] Reports on: Firebase project `metastadium-my`, database in Singapore, Google sign-in
+- [ ] **Sign in once at https://metastadium.vercel.app/moderate, then add yourself as a moderator.** Until then
+      nobody can approve reports
 - [ ] Major upgrades: Next 16, Firebase 13, Vitest 5
 
 ## Phase 0: venue data
@@ -51,7 +52,8 @@ compared a drawing with a photo from a known seat.
 - [x] Four-step form, Google sign-in, moderation page, public totals
 - [x] Rules: five a day per person, final decisions, one vote per person. 7 rule tests
 - [x] Whole flow run against local emulators
-- [ ] Real Firebase project, then add yourself as a moderator
+- [x] Real Firebase project
+- [ ] First moderator added
 - [ ] First 10 real reports
 - [ ] Photos: need Firebase's paid plan, so left out
 

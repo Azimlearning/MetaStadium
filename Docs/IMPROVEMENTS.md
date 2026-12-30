@@ -85,7 +85,7 @@ Checked in a real browser against the final build, at desktop and phone width.
 | Group finder | yes | Each filter changes the results |
 | Plan and getting started steps | yes | All four steps, survives a reload, recovers from damaged data |
 | Welcome and guided tour, 6 chapters | yes | Clicked through to the end on both sizes |
-| Report, moderate, publish, daily limit | yes, locally | Full run against Firebase's local emulators. Never run on a real project |
+| Report, moderate, publish, daily limit | yes, locally | Full run against Firebase's local emulators. On the live project, only the sign-in window and the locked-down rules were checked |
 | Hosted site | yes | The same browser walk against metastadium.vercel.app |
 
 ## What changed, by theme
@@ -103,8 +103,7 @@ Checked in a real browser against the final build, at desktop and phone width.
 |---|---|
 | Photo check at Stadium Perak | Needs a person in a seat. Still the most valuable next step |
 | Row counts, stand heights and steepness | No public source found. Marked as estimates |
-| Reports on the live site | The Firebase project is ready. Google sign-in needs a public support email first |
-| Final logo | Three options in [brand/options](brand/options/) |
+| First moderator | Azim signs in once on the live site, then gets added. Until then nobody can approve reports |
 | Next 16, Firebase 13, Vitest 5 | Major upgrades. They clear the remaining `npm audit` warnings but need their own round of testing |
 | Seat numbers within a row | The view is from the middle of the block |
 | Embedding in a ticket seller's checkout | New long-term goal, see [PRD § 8](PRD.md#8-long-term-direction-inside-the-ticket-sellers-checkout) |

@@ -1,5 +1,7 @@
 <div align="center">
 
+<img src="Docs/brand/kit/png/readme-logo.png" width="300" alt="MetaStadium">
+
 # MetaStadium
 
 **See the view from a seat before you buy the ticket.**<br>
@@ -60,7 +62,7 @@ npm run dev      # http://localhost:3000
 | **Compare** | Two seats side by side, the better figure in green. The link remembers both. |
 | **Group finder** | Blocks where your group fits in one row, under a roof, in the shade or near a gate. |
 | **Your plan** | Save seats and your event in this browser. It counts down and compares them for you. |
-| **Reports** | "There was a pillar." Signed-in visitors report, a moderator checks, the block shows the total. Off until you add a Firebase project. |
+| **Reports** | "There was a pillar." Signed-in visitors report, a moderator checks, the block shows the total. |
 
 Venues: **TM Stadium Nasional** (Bukit Jalil), **Unifi Arena** (formerly Axiata Arena) and **Stadium Perak**, Ipoh.
 
@@ -135,9 +137,10 @@ Run from `MetaStadium/`.
 
 ## Turning on reports
 
-Without this the app is complete except that the report form is hidden.
+The live site has this on. In your own copy, the app is complete without it, except that the report
+form is hidden.
 
-1. Create a Firebase project. Turn on Firestore and Google sign-in. The free plan is enough.
+1. Create a Firebase project. Turn on Firestore and Google sign-in, and add your site's address under Authentication, Settings, Authorized domains. The free plan is enough.
 2. Copy `frontend/.env.local.example` to `frontend/.env.local` and fill in the four values.
 3. Publish the rules and index: `firebase deploy --only firestore --project <your project>`.
 4. Sign in on `/moderate`. It shows your user id. In the Firebase console, add an empty document with that id to a `moderators` collection.
