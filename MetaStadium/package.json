@@ -1,0 +1,20 @@
+{
+  "name": "metastadium",
+  "private": true,
+  "version": "0.1.0",
+  "workspaces": [
+    "packages/*",
+    "frontend"
+  ],
+  "scripts": {
+    "test": "npm run test --workspaces --if-present",
+    "typecheck": "npm run typecheck --workspaces --if-present",
+    "validate-venues": "npm run validate-venues --workspace=@metastadium/geometry",
+    "dev": "npm run dev --workspace=frontend",
+    "build": "npm run build --workspaces --if-present",
+    "test:rules": "firebase emulators:exec --only firestore --project demo-metastadium \"node --test firebase/rules.test.mjs\""
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}

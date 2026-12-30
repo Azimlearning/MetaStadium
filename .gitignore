@@ -1,0 +1,11 @@
+# Private or local only
+MASTER_PROMPT.md
+stadium-before-*.tgz
+.claude/
+.vercel
+.env
+.env*.local
+.firebaserc.local
+*.log
+node_modules/
+*.tsbuildinfo

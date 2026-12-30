@@ -1,0 +1,64 @@
+rules_version = '2';
+
+// Docs/DATA_MODEL.md §3. There is no server: these rules are the only thing
+// between a signed-in visitor and the data. Tests: firebase/rules.test.mjs.
+service cloud.firestore {
+  match /databases/{database}/documents {
+
+    function isModerator() {
+      return request.auth != null
+        && exists(/databases/$(database)/documents/moderators/$(request.auth.uid));
+    }
+
+    function today() {
+      return int(request.time.toMillis() / 86400000);
+    }
+
+    // Five ids per person per day, and a used one cannot be created again:
+    // that is the rate limit.
+    function isOwnSlot(reportId) {
+      let prefix = request.auth.uid + '_' + string(today()) + '_';
+      return reportId in [prefix + '0', prefix + '1', prefix + '2', prefix + '3', prefix + '4'];
+    }
+
+    function isValidReport(r) {
+      return r.keys().hasOnly(['venueId', 'blockId', 'rowStart', 'rowEnd', 'obstructionType', 'area',
+                               'description', 'day', 'submittedBy', 'moderationStatus', 'submittedAt'])
+        && r.venueId in ['bukit-jalil', 'axiata-arena', 'stadium-perak']
+        && r.blockId is string && r.blockId.matches('[a-z0-9-]{1,20}')
+        && r.rowStart is int && r.rowEnd is int
+        && r.rowStart >= 1 && r.rowStart <= r.rowEnd && r.rowEnd <= 60
+        && r.obstructionType in ['pillar', 'railing', 'screen', 'camera_platform', 'safety_net', 'standing_crowd', 'other']
+        && r.area is int && r.area >= 0 && r.area <= 8
+        && r.description is string && r.description.size() <= 300
+        && r.day == today()
+        && r.submittedBy == request.auth.uid
+        && r.moderationStatus == 'pending'
+        && r.submittedAt == request.time;
+    }
+
+    match /obstruction_reports/{reportId} {
+      allow create: if request.auth != null && isOwnSlot(reportId) && isValidReport(request.resource.data);
+      allow read: if isModerator() || (request.auth != null && resource.data.submittedBy == request.auth.uid);
+      // A moderator can decide once, not rewrite.
+      allow update: if isModerator()
+        && resource.data.moderationStatus == 'pending'
+        && request.resource.data.diff(resource.data).affectedKeys().hasOnly(['moderationStatus'])
+        && request.resource.data.moderationStatus in ['approved', 'rejected'];
+      allow delete: if false; // rejected reports are kept
+    }
+
+    match /block_aggregates/{aggregateId} {
+      allow read: if true;
+      allow create, update: if isModerator();
+      allow delete: if false;
+    }
+
+    // Added by hand in the Firebase console: one empty document per moderator,
+    // named with their user id. A person can only check themselves.
+    match /moderators/{uid} {
+      allow get: if request.auth != null && request.auth.uid == uid;
+      allow list, write: if false;
+    }
+  }
+}

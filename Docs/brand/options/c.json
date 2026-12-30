@@ -1,0 +1,25 @@
+{
+  "label": "C. Row letter",
+  "name": "MetaStadium",
+  "tagline": "See the view from a seat before you buy",
+  "idea": "A letter tile that reads like the row sign at the end of a stand, with a monospaced name like the figures in the app. The plainest and quickest to recognise as text.",
+  "ink": "#0B0D10",
+  "paper": "#E6EAEF",
+  "accent": "#4FD1C5",
+  "font": {
+    "family": "JetBrains Mono",
+    "weight": 700,
+    "tracking": "-0.05em",
+    "google": "JetBrains+Mono:wght@700"
+  },
+  "wordmark": {
+    "accent_char": "",
+    "case": "as-is"
+  },
+  "mark": {
+    "type": "monogram",
+    "letter": "M",
+    "tile": "rounded",
+    "accent": "none"
+  }
+}

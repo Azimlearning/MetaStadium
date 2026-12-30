@@ -1,0 +1,25 @@
+{
+  "label": "B. Your block",
+  "name": "MetaStadium",
+  "tagline": "See the view from a seat before you buy",
+  "idea": "The bowl from above with one block lit: yours. It matches the plan drawings in the app and is recognised as a stadium at a glance.",
+  "ink": "#0B0D10",
+  "paper": "#E6EAEF",
+  "accent": "#4FD1C5",
+  "font": {
+    "family": "Space Grotesk",
+    "weight": 700,
+    "tracking": "-0.03em",
+    "google": "Space+Grotesk:wght@700"
+  },
+  "wordmark": {
+    "accent_char": "",
+    "case": "as-is"
+  },
+  "mark": {
+    "type": "symbol",
+    "svg": "b-symbol.svg",
+    "tile": "rounded",
+    "tile_color": "#0B0D10"
+  }
+}

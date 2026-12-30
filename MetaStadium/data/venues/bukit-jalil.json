@@ -1,0 +1,76 @@
+{
+  "schemaVersion": 2,
+  "id": "bukit-jalil",
+  "name": "TM Stadium Nasional",
+  "formerName": "Stadium Nasional Bukit Jalil",
+  "aliases": ["TM National Stadium", "Bukit Jalil National Stadium"],
+  "city": "Kuala Lumpur",
+  "type": "outdoor_bowl",
+
+  "location": {
+    "lat": 3.054664,
+    "lon": 101.691363,
+    "timezone": "Asia/Kuala_Lumpur",
+    "orientationDeg": 0,
+    "orientationConfidence": "sourced"
+  },
+
+  "publishedCapacity": 87411,
+  "buildingHalfExtentsM": [143.2, 112.5],
+  "field": { "type": "football", "lengthM": 105, "widthM": 68, "focus": { "label": "the near touchline", "lengthM": 105, "widthM": 68 } },
+
+  "targets": [
+    { "id": "centre", "label": "Pitch centre", "kind": "field", "point": [0, 0, 0] },
+    { "id": "north-goal", "label": "North goal", "kind": "field", "point": [52.5, 0, 0] },
+    { "id": "south-goal", "label": "South goal", "kind": "field", "point": [-52.5, 0, 0] },
+    { "id": "stage", "label": "Concert stage, south end", "kind": "stage", "point": [-45, 2, 0], "note": "Generic end stage. Every tour builds its own, so check your event's plan." }
+  ],
+
+  "tiers": [
+    { "id": "lower", "label": "Level 1", "rows": 22, "rowRun": 0.80, "rowRise": 0.35, "baseY": 2, "seatWidth": 0.50, "eyeHeight": 1.20, "confidence": "estimated", "footprint": { "straightHalfM": 42.2, "endRadiusM": 50.5 } },
+    { "id": "middle", "label": "Level 2", "rows": 21, "rowRun": 0.80, "rowRise": 0.45, "baseY": 11, "seatWidth": 0.50, "eyeHeight": 1.20, "confidence": "estimated", "footprint": { "straightHalfM": 37, "endRadiusM": 69.5 } },
+    { "id": "upper", "label": "Level 3", "rows": 25, "rowRun": 0.80, "rowRise": 0.55, "baseY": 24, "seatWidth": 0.50, "eyeHeight": 1.20, "confidence": "estimated", "footprint": { "straightHalfM": 31.5, "endRadiusM": 89.5 } }
+  ],
+
+  "sections": [
+    { "tierId": "lower", "count": 34, "labelPrefix": "Blok", "firstNumber": 101, "arcZeroSection": 5.5 },
+    { "tierId": "middle", "count": 34, "labelPrefix": "Blok", "firstNumber": 201, "arcZeroSection": 5.5 },
+    { "tierId": "upper", "count": 34, "labelPrefix": "Blok", "firstNumber": 301, "arcZeroSection": 5.5 }
+  ],
+  "blockNames": {
+    "confidence": "sourced",
+    "note": "Block numbers are the ones on current seat maps. Where each block starts and ends is estimated, and can be up to three blocks out near the corners."
+  },
+  "rowLabels": "number",
+
+  "roofs": [
+    { "outer": { "straightHalfM": 30.7, "endRadiusM": 112.5 }, "inner": { "straightHalfM": 32.5, "endRadiusM": 42.5 }, "y": 42, "planConfidence": "sourced", "heightConfidence": "estimated" }
+  ],
+
+  "gates": [
+    { "id": "A", "label": "Pintu A", "position": [142.1, -74.0] },
+    { "id": "B", "label": "Pintu B", "position": [157.4, -6.9] },
+    { "id": "C", "label": "Pintu C", "position": [3.7, 119.8] },
+    { "id": "D", "label": "Pintu D", "position": [-152.0, -4.5] },
+    { "id": "E", "label": "Pintu E", "position": [-135.6, -74.2] }
+  ],
+  "station": { "name": "Bukit Jalil LRT", "position": [385.2, 94.9] },
+
+  "sources": [
+    { "field": "name", "url": "https://www.freemalaysiatoday.com/category/nation/2026/03/13/bukit-jalil-national-stadium-renamed-tm-national-stadium", "accessed": "2026-12-30", "note": "Renamed March 2026 under a three-year partnership. The id stays bukit-jalil because sponsors change." },
+    { "field": "location, orientationDeg", "url": "https://www.openstreetmap.org/way/618411683", "accessed": "2026-12-30", "note": "Mapped pitch outline. Long side bears 359.9 degrees; centre taken as the scene origin." },
+    { "field": "buildingHalfExtentsM", "url": "https://www.openstreetmap.org/way/24691651", "accessed": "2026-12-30", "note": "286 x 225 m outline." },
+    { "field": "roofs[0] plan", "url": "https://www.openstreetmap.org/way/618405069", "accessed": "2026-12-30", "note": "36 mapped membrane panels. Their inner ends sit about 75 m from centre on the long axis and 42.5 m on the short one. Height is not published; 42 m clears the estimated top row." },
+    { "field": "gates", "url": "https://www.openstreetmap.org/node/10168292828", "accessed": "2026-12-30", "note": "Five mapped entrances named Pintu A to E. Seat maps also show a Gate F on the north-west, which is not mapped." },
+    { "field": "station.position", "url": "https://www.openstreetmap.org/node/3081369956", "accessed": "2026-12-30" },
+    { "field": "publishedCapacity, field", "url": "https://en.wikipedia.org/wiki/Bukit_Jalil_National_Stadium", "accessed": "2026-12-30", "note": "87,411 in use. Split 23,560 / 26,586 / 37,265 by tier per skyscrapercity.com thread 455643." },
+    { "field": "sections", "url": "https://www.jticketing.com/guides/tm-national-stadium-3d-seat-view", "accessed": "2026-12-30", "note": "Levels 101-134, 201-234, 301-334, agreeing with klconcert.com for 2xx and 3xx. Gate B faces the gap between 305 and 306 and Gate C sits beside 313/314, which fixes the start point and direction. Gates A and E come out two to three blocks away from where the same page puts them." }
+  ],
+
+  "lastValidated": null,
+  "accuracy": [
+    "Mapped or published: the pitch and its compass direction, the stadium outline, the roof outline, gates A to E, block numbers and total seats.",
+    "Estimated: how steep and how high each level is, how many rows it has, and exactly where each block starts. They are chosen so all three levels fit inside the mapped outline and hold the published number of seats.",
+    "Not checked against a photo from a real seat yet."
+  ]
+}

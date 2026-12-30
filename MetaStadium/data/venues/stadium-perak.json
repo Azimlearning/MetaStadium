@@ -1,0 +1,64 @@
+{
+  "schemaVersion": 2,
+  "id": "stadium-perak",
+  "name": "Stadium Perak",
+  "city": "Ipoh",
+  "type": "outdoor_bowl",
+
+  "location": {
+    "lat": 4.60948,
+    "lon": 101.103535,
+    "timezone": "Asia/Kuala_Lumpur",
+    "orientationDeg": 0.3,
+    "orientationConfidence": "sourced"
+  },
+
+  "publishedCapacity": 42500,
+  "buildingHalfExtentsM": [116.5, 84.3],
+  "field": { "type": "football", "lengthM": 105, "widthM": 68, "focus": { "label": "the near touchline", "lengthM": 105, "widthM": 68 } },
+
+  "targets": [
+    { "id": "centre", "label": "Pitch centre", "kind": "field", "point": [0, 0, 0] },
+    { "id": "north-goal", "label": "North goal", "kind": "field", "point": [52.5, 0, 0] },
+    { "id": "south-goal", "label": "South goal", "kind": "field", "point": [-52.5, 0, 0] }
+  ],
+
+  "tiers": [
+    { "id": "lower", "label": "Lower rows", "rows": 24, "rowRun": 0.80, "rowRise": 0.38, "baseY": 2, "seatWidth": 0.50, "eyeHeight": 1.20, "confidence": "estimated", "footprint": { "straightHalfM": 42.2, "endRadiusM": 50.5 } },
+    { "id": "upper", "label": "Upper rows", "rows": 13, "rowRun": 0.80, "rowRise": 0.50, "baseY": 13, "seatWidth": 0.50, "eyeHeight": 1.20, "confidence": "estimated", "footprint": { "straightHalfM": 35, "endRadiusM": 70.5 } }
+  ],
+
+  "sections": [
+    { "tierId": "lower", "count": 16, "labelPrefix": "Lower", "idPrefix": "lower-", "names": ["N", "NNE", "NE", "ENE", "E", "ESE", "SE", "SSE", "S", "SSW", "SW", "WSW", "W", "WNW", "NW", "NNW"], "arcZeroSection": 1 },
+    { "tierId": "upper", "count": 16, "labelPrefix": "Upper", "idPrefix": "upper-", "names": ["N", "NNE", "NE", "ENE", "E", "ESE", "SE", "SSE", "S", "SSW", "SW", "WSW", "W", "WNW", "NW", "NNW"], "arcZeroSection": 1 }
+  ],
+  "blockNames": {
+    "confidence": "estimated",
+    "note": "No public seat map of Stadium Perak numbers its blocks, so these are named by compass direction. They will not match your ticket. The covered grandstand is W."
+  },
+  "rowLabels": "number",
+
+  "roofs": [
+    { "outer": [[48.2, -81.5], [47.7, -53.8], [-50, -55.6], [-49.5, -83.3]], "y": 24, "planConfidence": "sourced", "heightConfidence": "estimated" }
+  ],
+
+  "gates": [],
+  "station": null,
+
+  "sources": [
+    { "field": "location, orientationDeg", "url": "https://www.openstreetmap.org/way/617586947", "accessed": "2026-12-30", "note": "Mapped pitch outline, 105.1 m on the long side, bearing 0.3 degrees." },
+    { "field": "buildingHalfExtentsM", "url": "https://www.openstreetmap.org/way/617586948", "accessed": "2026-12-30", "note": "233 x 168 m outline." },
+    { "field": "roofs[0] plan", "url": "https://www.openstreetmap.org/way/642805612", "accessed": "2026-12-30", "note": "One 98 x 28 m roof, over the west grandstand only. Height is not published." },
+    { "field": "publishedCapacity", "url": "https://en.wikipedia.org/wiki/Perak_Stadium", "accessed": "2026-12-30", "note": "42,500. The article also confirms a certified 400 m track, which sets how close the front row can be." },
+    { "field": "field", "url": "https://www.openstreetmap.org/way/617586947", "accessed": "2026-12-30", "note": "Mapped 105 x 72 m; kept at the standard 105 x 68 m because the mapped width may include the run-off." },
+    { "field": "tiers", "url": null, "note": "NOT SOURCED. Whether the stand is really split into two levels has not been confirmed." }
+  ],
+
+  "lastValidated": null,
+  "accuracy": [
+    "Mapped or published: the pitch and its compass direction, the stadium outline, the grandstand roof and total seats.",
+    "Estimated: rows, steepness, height, and the split into lower and upper rows. This is the least certain of the three venues.",
+    "Named by us: every block. We found no public seat map with block numbers.",
+    "Not checked against a photo from a real seat yet."
+  ]
+}

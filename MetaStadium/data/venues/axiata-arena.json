@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 2,
+  "id": "axiata-arena",
+  "name": "Unifi Arena",
+  "formerName": "Axiata Arena",
+  "aliases": ["Putra Indoor Stadium"],
+  "city": "Kuala Lumpur",
+  "type": "indoor_arena",
+
+  "location": {
+    "lat": 3.05376,
+    "lon": 101.693462,
+    "timezone": "Asia/Kuala_Lumpur",
+    "orientationDeg": 90,
+    "orientationConfidence": "sourced"
+  },
+
+  "publishedCapacity": 16000,
+  "modelledSeats": 13000,
+  "buildingHalfExtentsM": [55.6, 43.5],
+  "field": { "type": "court", "lengthM": 69, "widthM": 35, "focus": { "label": "the near side of a badminton court", "lengthM": 13.4, "widthM": 6.1 } },
+
+  "targets": [
+    { "id": "centre", "label": "Court centre", "kind": "field", "point": [0, 0, 0] },
+    { "id": "stage", "label": "End stage (concert)", "kind": "stage", "point": [30, 2, 0], "note": "Generic end stage. Every tour builds its own, so check your event's plan." }
+  ],
+
+  "tiers": [
+    { "id": "aras2", "label": "Aras 2", "rows": 6, "rowRun": 0.80, "rowRise": 0.40, "baseY": 1.5, "seatWidth": 0.48, "eyeHeight": 1.20, "confidence": "estimated", "footprint": { "straightHalfM": 17.5, "endRadiusM": 20 } },
+    { "id": "aras3", "label": "Aras 3", "rows": 12, "rowRun": 0.80, "rowRise": 0.45, "baseY": 5, "seatWidth": 0.48, "eyeHeight": 1.20, "confidence": "estimated", "footprint": { "straightHalfM": 15, "endRadiusM": 25.5 } },
+    { "id": "aras4", "label": "Aras 4", "rows": 8, "rowRun": 0.80, "rowRise": 0.50, "baseY": 14, "seatWidth": 0.48, "eyeHeight": 1.20, "confidence": "estimated", "footprint": { "straightHalfM": 13, "endRadiusM": 34.5 } }
+  ],
+
+  "sections": [
+    { "tierId": "aras2", "count": 8, "labelPrefix": "Seksyen", "firstNumber": 201, "arcZeroSection": 5.5 },
+    { "tierId": "aras3", "count": 22, "labelPrefix": "Seksyen", "firstNumber": 301, "arcZeroSection": 13.5 },
+    { "tierId": "aras4", "count": 20, "labelPrefix": "Seksyen", "firstNumber": 401, "arcZeroSection": 12.5 }
+  ],
+  "blockNames": {
+    "confidence": "sourced",
+    "note": "Section numbers are the ones on current seat maps. 301 to 304 and 401 to 404 are known to face an end stage; the rest are spaced evenly from there and may run the other way round. The position of 201 to 208 is a guess."
+  },
+  "rowLabels": "letters_skip_io",
+
+  "roofs": [
+    { "outer": [[55.6, -43.5], [55.6, 43.5], [-55.6, 43.5], [-55.6, -43.5]], "y": 24, "planConfidence": "sourced", "heightConfidence": "estimated" }
+  ],
+
+  "gates": [],
+  "station": { "name": "Bukit Jalil LRT", "position": [-138.5, -485.2] },
+
+  "sources": [
+    { "field": "name", "url": "https://www.freemalaysiatoday.com/category/nation/2026/03/13/bukit-jalil-national-stadium-renamed-tm-national-stadium", "accessed": "2026-12-30", "note": "Axiata Arena became Unifi Arena in March 2026. The id stays axiata-arena because sponsors change." },
+    { "field": "location, orientationDeg, buildingHalfExtentsM, roofs[0] plan", "url": "https://www.openstreetmap.org/way/24691653", "accessed": "2026-12-30", "note": "111 x 87 m building with its long side running east-west." },
+    { "field": "publishedCapacity, modelledSeats, field", "url": "https://en.wikipedia.org/wiki/Unifi_Arena", "accessed": "2026-08-14", "note": "16,000 = 13,000 fixed + 3,000 retractable. Only the fixed seats are modelled. Court 69 x 35 m; another guide says 69 x 25 m." },
+    { "field": "field.focus", "url": "https://en.wikipedia.org/wiki/Badminton", "accessed": "2026-12-30", "note": "Doubles court, 13.4 x 6.1 m, taken as one court in the middle of the floor. Tournaments lay out several." },
+    { "field": "sections", "url": "https://klconcert.com/venue/unifi-arena-axiata-arena-kuala-lumpur/seating-plan", "accessed": "2026-12-30", "note": "Aras 2: 201-208, Aras 3: 301-322, Aras 4: 401-420. Some concert plans use 2xx for floor blocks instead." },
+    { "field": "sections[].arcZeroSection, rowLabels", "url": "https://www.jticketing.com/guides/unifi-arena-3d-seat-view", "accessed": "2026-12-30", "note": "301-304 and 401-404 face an end stage straight on. Rows are lettered from A at the front, skipping I and O." },
+    { "field": "station.position", "url": "https://www.openstreetmap.org/node/3081369956", "accessed": "2026-12-30" }
+  ],
+
+  "lastValidated": null,
+  "accuracy": [
+    "Mapped or published: the building outline and direction, section numbers, row lettering, which sections face an end stage, and total fixed seats.",
+    "Estimated: how steep and how high each level is, how many rows it has, and where most sections start and end. They are chosen to fit inside the mapped building and hold about the published number of fixed seats.",
+    "Not modelled: the 3,000 retractable seats, and floor seating for concerts.",
+    "Not checked against a photo from a real seat yet."
+  ]
+}

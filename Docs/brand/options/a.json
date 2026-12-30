@@ -1,0 +1,25 @@
+{
+  "label": "A. Sightline",
+  "name": "MetaStadium",
+  "tagline": "See the view from a seat before you buy",
+  "idea": "Your eye, the head in front, and the line that passes over it to the pitch. It is the one thing the app measures and ticket sites do not, drawn like a section through the stand.",
+  "ink": "#0B0D10",
+  "paper": "#E6EAEF",
+  "accent": "#4FD1C5",
+  "font": {
+    "family": "Space Grotesk",
+    "weight": 600,
+    "tracking": "-0.02em",
+    "google": "Space+Grotesk:wght@600"
+  },
+  "wordmark": {
+    "accent_char": "",
+    "case": "as-is"
+  },
+  "mark": {
+    "type": "symbol",
+    "svg": "a-symbol.svg",
+    "tile": "rounded",
+    "tile_color": "#0B0D10"
+  }
+}

@@ -1,0 +1,24 @@
+# Dependencies
+node_modules/
+.pnp
+.pnp.js
+
+# Next.js
+frontend/.next/
+frontend/out/
+frontend/build/
+
+# Testing / build artifacts
+packages/*/dist/
+coverage/
+
+# Env
+.env
+.env*.local
+!frontend/.env.local.example
+
+# Misc
+.DS_Store
+*.log
+npm-debug.log*
+.vercel
